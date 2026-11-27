@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- DOCTYPE avisa ao navegador que este arquivo usa HTML5 -->
+<html lang="pt-BR">
+<!-- lang="pt-BR" ajuda leitores de tela e tradutores a saberem o idioma -->
+<head>
+  <!-- HEAD: informações da página que o visitante não vê no corpo do site -->
+  <meta charset="UTF-8"> <!-- permite acentos e ç sem quebrar -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- faz o site se ajustar ao celular -->
+  <title>Corporação Umbrella - Agendamento de exames</title> <!-- texto que aparece na aba do navegador -->
+  <!-- FAVICON: o ícone pequeno da aba (item 8 do trabalho) -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="shortcut icon" href="img/favicon.ico">
+  <!-- Liga o arquivo de estilos (CSS) a esta página -->
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <!-- 1. CABEÇALHO: logotipo + nome do site (item 8: logotipo) -->
+  <header class="cabecalho">
+    <img src="img/logo.png" alt="Símbolo da Corporação Umbrella"> <!-- alt descreve a imagem (acessibilidade) -->
+    <h1>Corporação Umbrella</h1> <!-- h1 = título principal, só um por página -->
+  </header>
+
+  <!-- 2. MENU: nav marca a área de navegação. Cada link leva a uma página ou seção -->
+  <nav class="menu">
+    <a href="index.html">Início</a>
+    <a href="login-recepcao.html">Recepção</a>
+    <a href="login-medico.html">Médico</a>
+    <a href="#contato">Contato</a> <!-- #contato rola a página até o elemento com id="contato" -->
+  </nav>
+
+  <main> <!-- main = conteúdo principal da página -->
+
+    <!-- 3. BANNER: mensagem de boas-vindas e botão de ação -->
+    <section class="banner">
+      <h2>Agendamento de exames</h2>
+      <p>Marque exames e organize o atendimento.</p>
+      <a class="botao" href="#acessos">Entrar</a> <!-- desce até os cartões de acesso -->
+    </section>
+
+    <!-- 4. CARTÕES DE ACESSO: um para cada tipo de usuário (dois logins diferentes) -->
+    <section class="cartoes" id="acessos">
+      <article class="cartao">
+        <h3>Recepção</h3>
+        <p>Cadastra o paciente e marca os exames.</p>
+        <a class="botao" href="login-recepcao.html">Entrar</a>
+      </article>
+      <article class="cartao">
+        <h3>Médico</h3>
+        <p>Consulta a agenda de exames da sua especialidade.</p>
+        <a class="botao" href="login-medico.html">Entrar</a>
+      </article>
+    </section>
+
+    <!-- 5. COMO FUNCIONA: três passos, cada um num bloco -->
+    <h2 class="secao-titulo">Como funciona</h2>
+    <section class="passos">
+      <div class="passo"><h3>1. Cadastro</h3><p>A recepção registra os dados do paciente.</p></div>
+      <div class="passo"><h3>2. Exame</h3><p>A recepção escolhe o exame e o médico.</p></div>
+      <div class="passo"><h3>3. Agenda</h3><p>O médico vê os exames marcados para ele.</p></div>
+    </section>
+  </main>
+
+  <!-- 6. RODAPÉ: formulário de contato (item 8) e endereço -->
+  <footer class="rodape" id="contato">
+    <h2>Contato</h2>
+    <!-- form agrupa os campos. Como o site é estático, não envia para lugar nenhum ainda -->
+    <form id="form-contato" action="#" method="post">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required> <!-- required obriga a preencher -->
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required> <!-- type="email" valida o formato -->
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+      <button class="botao" type="submit">Enviar</button>
+    </form>
+    <p class="endereco">Avenida Claudino Barreto Rios, 80 - Wanderley - BA | contato@corporacaoumbrella.com</p>
+  </footer>
+
+  <script src="js/sistema.js"></script>
+</body>
+</html>
